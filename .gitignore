@@ -1,0 +1,20 @@
+# Raw and downloaded datasets
+Development_data/
+*.zip
+*.rar
+*.wav
+
+# Generated project data and results
+Malaria-vector/data/
+Malaria-vector/result/
+
+# Python and editor files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+
+# OS metadata
+.DS_Store
+Thumbs.db
